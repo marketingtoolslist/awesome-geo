@@ -112,11 +112,13 @@ Practical, engine-agnostic groundwork that most GEO research and guides converge
 - [**Marie Haynes**](https://mariehaynes.com/newsletter) — Research-first newsletter with a strong quality/E-E-A-T lens applied to generative search.
 - [**Mike King — Rank Report (iPullRank)**](https://ipullrank.com/blog) — Technical research blog and newsletter on how LLMs select and cite sources; one of the more rigorous technical voices in the space.
 - [**The GTM Index — AI Search & GEO resource hub**](https://thegtmindex.com/geo/) — Curated, quarterly-updated round-up of tools, newsletters, and communities.
+- [**AI Search Signals Newsletter**](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7500000358623166464) — LinkedIn newsletter covering how AI search engines retrieve, rank, cite, and recommend sources.
 
 ## Communities
 
 - [Gen Engine Optimizers](https://genengineoptimizers.com/) — GEO-focused Slack community (via the "Grow Your Agency" network) with a dedicated `#llm-visibility` channel and active case-study sharing.
 - [The AEO Community](https://theaeocommunity.com/) — Free Slack community for AEO/GEO practitioners; expects members to share real experiments rather than generic advice.
+- [**The GEO Community**](https://thegeocommunity.com/) — Community for GEO practitioners with guided learning paths, technical guides, and AI search experiments.
 - [The SEO Community](https://theseocommunity.com/) — Large, long-running general SEO Slack (5,000+ members) with active AI/generative-search channels.
 
 ## Related Awesome Lists

@@ -43,6 +43,7 @@ Functionally, the work is the same regardless of label: structure content around
 - [**E-GEO: A Testbed for GEO in E-Commerce**](https://arxiv.org/abs/2511.20867) — The first e-commerce-specific GEO benchmark, evaluating rewriting heuristics across 7,000+ product queries.
 - **Multi-Source Corroboration in GEO** *(Rankfor.AI, 2026)* — Empirical study on cross-platform citation optimization, finding large citation-rate gains when consistent information appears across 5–10 independent, high-authority sources.
 - [**Awesome-GEO** by DavidHuji](https://github.com/DavidHuji/Awesome-GEO) — An actively maintained, deeper research-paper collection covering adversarial GEO topics (ranking manipulation, prompt injection risks) alongside the core visibility literature — a good companion for anyone going past the practitioner layer.
+- [**AI-index NL**](https://doi.org/10.5281/zenodo.24832364) — Open CC BY dataset (Sysenko, 2026) of which local businesses ChatGPT, Google AI Overviews and AI Mode name for fixed buyer questions per Dutch town and trade, asked logged out in monthly editions, useful for checking how stable local AI recommendations are.
 
 ## Official Platform Documentation
 

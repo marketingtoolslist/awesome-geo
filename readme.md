@@ -4,7 +4,6 @@
 
 GEO is the term academic research settled on for this discipline, and the one Wikipedia treats as canonical (with AEO, LLMO, AIO, and "AI SEO" redirecting to it). This list collects the research, official documentation, tools, and communities that define the field as it stands in mid-2026. Contributions welcome — see [Contributing](#contributing).
 
-- [**ai-agent-reach-check**](https://github.com/djsean-dotcom/ai-agent-reach-check) - Open description of a method to check whether AI search, training and on-demand agents can reach and read a website, using robots.txt group matching, live per-crawler fetches, a training vs search split, and a static HTML vs JavaScript readability check.
 ## Contents
 
 - [What Is GEO?](#what-is-geo)
@@ -79,6 +78,7 @@ Commercial tools that monitor how often and how favorably a brand is mentioned o
 
 ### Open-Source Tools
 
+- [**ai-agent-reach-check**](https://github.com/djsean-dotcom/ai-agent-reach-check) - Open description of a method to check whether AI search, training and on-demand agents can reach and read a website, using robots.txt group matching, live per-crawler fetches, a training vs search split, and a static HTML vs JavaScript readability check.
 - [**Elmo**](https://github.com/elmohq/elmo) — Self-hosted, MIT-licensed AI-visibility tracker. Runs prompts against ChatGPT, Claude, Perplexity, Gemini, Copilot, and Google AI Overviews via your own API keys, so prompt history and data stay on your infrastructure. Widely regarded as the most actively maintained open-source option in this space.
 - [**geo-aeo-tracker**](https://github.com/danishashko/geo-aeo-tracker) — Local-first, Next.js-based AI-visibility dashboard tracking six AI models via scraping APIs; includes a built-in site-audit crawler for AI-readiness checks.
 - [**GEO topic pages on GitHub**](https://github.com/topics/generative-engine-optimization) — Browse the `generative-engine-optimization` and `ai-visibility` topic pages directly for the newest CLI tools, MCP-based skills, and citation-testing frameworks — this corner of the ecosystem changes fast enough that a static list goes stale within months.

@@ -4,6 +4,7 @@
 
 GEO is the term academic research settled on for this discipline, and the one Wikipedia treats as canonical (with AEO, LLMO, AIO, and "AI SEO" redirecting to it). This list collects the research, official documentation, tools, and communities that define the field as it stands in mid-2026. Contributions welcome — see [Contributing](#contributing).
 
+- [**ai-agent-reach-check**](https://github.com/djsean-dotcom/ai-agent-reach-check) - Open description of a method to check whether AI search, training and on-demand agents can reach and read a website, using robots.txt group matching, live per-crawler fetches, a training vs search split, and a static HTML vs JavaScript readability check.
 ## Contents
 
 - [What Is GEO?](#what-is-geo)

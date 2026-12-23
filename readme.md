@@ -74,6 +74,7 @@ Commercial tools that monitor how often and how favorably a brand is mentioned o
 - [AirOps](https://www.airops.com/) — Connects visibility data directly to content briefing and production.
 - [AthenaHQ](https://www.athenahq.ai/) — Known for large-scale AI-response analysis and free visibility reports.
 - [Conductor](https://www.conductor.com/) — Unified SEO + GEO platform for teams that don't want a separate tool.
+- [BrandWell](https://brandwell.ai/visibility/) — Tracks how a brand appears in search and AI answers, within a platform that also plans and creates content.
 - [Nightwatch](https://nightwatch.io/) / [SE Ranking](https://seranking.com/) — Established SEO tools that added generative-engine citation tracking modules.
 
 ### Open-Source Tools
